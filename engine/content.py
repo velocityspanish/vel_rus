@@ -286,6 +286,8 @@ Return ONLY a JSON array:
         },
         timeout=90,
     )
+    if response.status_code != 200:
+        print("[content] HTTP", response.status_code, response.headers.get("content-type", ""), response.text[:300])
     response.raise_for_status()
     content = response.json()["choices"][0]["message"]["content"].strip()
 
