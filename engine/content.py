@@ -299,7 +299,12 @@ Return ONLY a JSON array:
     if start >= 0 and end > start:
         content = content[start:end + 1]
 
-    data = json.loads(content)
+    try:
+        data = json.loads(content)
+    except json.JSONDecodeError:
+        import ast
+
+        data = ast.literal_eval(content)
     if not isinstance(data, list):
         raise ValueError("AI did not return a JSON array")
     return data
