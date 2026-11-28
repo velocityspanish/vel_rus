@@ -289,7 +289,12 @@ Return ONLY a JSON array:
     if response.status_code != 200:
         print("[content] HTTP", response.status_code, response.headers.get("content-type", ""), response.text[:300])
     response.raise_for_status()
-    content = response.json()["choices"][0]["message"]["content"].strip()
+    try:
+        payload = response.json()
+    except ValueError:
+        print("[content] non-JSON 200 body:", response.text[:300])
+        raise
+    content = payload["choices"][0]["message"]["content"].strip()
 
     if "```json" in content:
         content = content.split("```json", 1)[1].split("```", 1)[0].strip()
