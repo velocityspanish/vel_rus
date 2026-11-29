@@ -29594,7 +29594,28 @@
       "transliteration": "Ya vybirayu mir, vmesto zlosti.",
       "category": "Forgiveness",
       "generated_at": "2026-11-28T17:57:25.700382"
+    },
+    {
+      "english": "I can do this, right now.",
+      "russian": "Я могу, прямо сейчас.",
+      "transliteration": "Ya mogu, pryam seychas.",
+      "category": "Confidence",
+      "generated_at": "2026-11-29T02:53:17.413632"
+    },
+    {
+      "english": "I’m ready to speak Russian.",
+      "russian": "Я готов(а) говорить по-русски.",
+      "transliteration": "Ya gotov(a) govorit po-russki.",
+      "category": "Confidence",
+      "generated_at": "2026-11-29T02:53:17.413645"
+    },
+    {
+      "english": "I’ll try again, no pressure.",
+      "russian": "Попробую снова, без стресса.",
+      "transliteration": "Poprobuyu snova, bez stressa.",
+      "category": "Confidence",
+      "generated_at": "2026-11-29T02:53:17.413647"
     }
   ],
-  "last_updated": "2026-11-28T17:57:25.700384"
+  "last_updated": "2026-11-29T02:53:17.413649"
 }
