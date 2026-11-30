@@ -29699,7 +29699,28 @@
       "transliteration": "Pust' tsel' dyshit, a ne davit.",
       "category": "Purpose",
       "generated_at": "2026-11-30T13:00:57.385597"
+    },
+    {
+      "english": "Slow down, say it clearly, then move on.",
+      "russian": "Сделай паузу, скажи ясно, потом дальше.",
+      "transliteration": "Sdelay pauzu, skazhi yasno, potom dalshe.",
+      "category": "Growth",
+      "generated_at": "2026-11-30T23:07:23.846771"
+    },
+    {
+      "english": "I reread, then I correct what matters.",
+      "russian": "Перечитываю, и исправляю главное.",
+      "transliteration": "Perechityvayu, i ispravlyayu glavnoe.",
+      "category": "Growth",
+      "generated_at": "2026-11-30T23:07:23.846782"
+    },
+    {
+      "english": "I keep going, even when I forget.",
+      "russian": "Я продолжаю, даже если забываю.",
+      "transliteration": "Ya prodolzhayu, dazhe esli zabivayu.",
+      "category": "Growth",
+      "generated_at": "2026-11-30T23:07:23.846784"
     }
   ],
-  "last_updated": "2026-11-30T13:00:57.385600"
+  "last_updated": "2026-11-30T23:07:23.846786"
 }
