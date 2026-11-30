@@ -29657,7 +29657,28 @@
       "transliteration": "Razozhmi ruki, ty v bezopasnosti.",
       "category": "Strength",
       "generated_at": "2026-11-29T18:32:26.764207"
+    },
+    {
+      "english": "You got this, I believe in you.",
+      "russian": "Ты справишься, я верю в тебя.",
+      "transliteration": "Ty spravish'sya, ya veryu v tebya.",
+      "category": "Kindness",
+      "generated_at": "2026-11-30T03:11:42.774568"
+    },
+    {
+      "english": "I’m glad you’re here with me.",
+      "russian": "Я рад(а), что ты рядом со мной.",
+      "transliteration": "Ya rad(a), chto ty ryadom so mnoy.",
+      "category": "Kindness",
+      "generated_at": "2026-11-30T03:11:42.774580"
+    },
+    {
+      "english": "No worries, I’ll help you out.",
+      "russian": "Не переживай, я помогу тебе.",
+      "transliteration": "Ne perezhivay, ya pomogu tebe.",
+      "category": "Kindness",
+      "generated_at": "2026-11-30T03:11:42.774582"
     }
   ],
-  "last_updated": "2026-11-29T18:32:26.764209"
+  "last_updated": "2026-11-30T03:11:42.774584"
 }
