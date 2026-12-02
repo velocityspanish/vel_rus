@@ -29783,7 +29783,28 @@
       "transliteration": "Ya blagodaren za tvoyu spokoynuyu dobrotu",
       "category": "Friendship",
       "generated_at": "2026-12-02T07:34:57.740187"
+    },
+    {
+      "english": "Be brave, even if your hands shake.",
+      "russian": "Будь смелым, даже если руки дрожат.",
+      "transliteration": "Bud' smelym, dazhe yesli ruki drozhat'.",
+      "category": "Courage",
+      "generated_at": "2026-12-02T17:17:50.969838"
+    },
+    {
+      "english": "Take a breath, then do it anyway.",
+      "russian": "Вдохни и сделай это всё равно.",
+      "transliteration": "Vdohnи i sdelaj eto vsyo ravno.",
+      "category": "Courage",
+      "generated_at": "2026-12-02T17:17:50.969854"
+    },
+    {
+      "english": "Let fear talk, but you decide.",
+      "russian": "Пусть страх говорит, а ты решай.",
+      "transliteration": "Pust' strakh govorit, a ty reshay.",
+      "category": "Courage",
+      "generated_at": "2026-12-02T17:17:50.969855"
     }
   ],
-  "last_updated": "2026-12-02T07:34:57.740189"
+  "last_updated": "2026-12-02T17:17:50.969856"
 }
