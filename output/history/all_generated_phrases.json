@@ -29846,7 +29846,28 @@
       "transliteration": "Slova prIdut, po shagham.",
       "category": "Confidence",
       "generated_at": "2026-12-03T12:18:22.766589"
+    },
+    {
+      "english": "Joy starts small, then spreads.",
+      "russian": "Радость начинается с малого, затем растёт.",
+      "transliteration": "Radost nachinayetsya s malogo, zatem rastet.",
+      "category": "Joy",
+      "generated_at": "2026-12-03T21:24:41.938046"
+    },
+    {
+      "english": "Breathe out stress, keep the joy.",
+      "russian": "Выдохни напряжение, оставь радость.",
+      "transliteration": "Vydohni napryazhenie, ostav radost.",
+      "category": "Joy",
+      "generated_at": "2026-12-03T21:24:41.938059"
+    },
+    {
+      "english": "Make room for laughter today.",
+      "russian": "Освободи место для смеха сегодня.",
+      "transliteration": "Osvobodi mesto dlya smekha segodnya.",
+      "category": "Joy",
+      "generated_at": "2026-12-03T21:24:41.938060"
     }
   ],
-  "last_updated": "2026-12-03T12:18:22.766591"
+  "last_updated": "2026-12-03T21:24:41.938062"
 }
