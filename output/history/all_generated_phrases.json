@@ -29825,7 +29825,28 @@
       "transliteration": "Ty spravish'sya, даzhe yesli trudno.",
       "category": "Success",
       "generated_at": "2026-12-03T01:43:09.057980"
+    },
+    {
+      "english": "I’m not afraid to try again.",
+      "russian": "Я не боюсь снова попробовать.",
+      "transliteration": "Ya ne boyus snova poprobovat.",
+      "category": "Confidence",
+      "generated_at": "2026-12-03T12:18:22.766576"
+    },
+    {
+      "english": "I’ll start small, and keep going.",
+      "russian": "Я начну с малого и продолжу.",
+      "transliteration": "Ya nachnu s malogoi prodolzhu.",
+      "category": "Confidence",
+      "generated_at": "2026-12-03T12:18:22.766587"
+    },
+    {
+      "english": "My words will come, step by step.",
+      "russian": "Слова придут, по шагам.",
+      "transliteration": "Slova prIdut, po shagham.",
+      "category": "Confidence",
+      "generated_at": "2026-12-03T12:18:22.766589"
     }
   ],
-  "last_updated": "2026-12-03T01:43:09.057982"
+  "last_updated": "2026-12-03T12:18:22.766591"
 }
