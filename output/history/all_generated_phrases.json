@@ -29804,7 +29804,28 @@
       "transliteration": "Pust' strakh govorit, a ty reshay.",
       "category": "Courage",
       "generated_at": "2026-12-02T17:17:50.969855"
+    },
+    {
+      "english": "Nice work, you’re improving, keep going.",
+      "russian": "Отлично, ты улучшаешься, продолжай.",
+      "transliteration": "Otlitšno, ty uluchshayeshsya, prodolzhay.",
+      "category": "Success",
+      "generated_at": "2026-12-03T01:43:09.057965"
+    },
+    {
+      "english": "Good effort, now take a small step.",
+      "russian": "Хорошие старания, сделай маленький шаг.",
+      "transliteration": "Horoshie staraniya, sdelay malen'kiy shag.",
+      "category": "Success",
+      "generated_at": "2026-12-03T01:43:09.057979"
+    },
+    {
+      "english": "You got this, even if it’s hard.",
+      "russian": "Ты справишься, даже если трудно.",
+      "transliteration": "Ty spravish'sya, даzhe yesli trudno.",
+      "category": "Success",
+      "generated_at": "2026-12-03T01:43:09.057980"
     }
   ],
-  "last_updated": "2026-12-02T17:17:50.969856"
+  "last_updated": "2026-12-03T01:43:09.057982"
 }
