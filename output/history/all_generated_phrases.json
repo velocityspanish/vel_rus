@@ -29951,7 +29951,28 @@
       "transliteration": "Spasibo za spokoynoe, uverennoe rukovodstvo.",
       "category": "Gratitude",
       "generated_at": "2026-12-05T11:33:19.437007"
+    },
+    {
+      "english": "I love you, stay close tonight.",
+      "russian": "Я тебя люблю, побудь рядом сегодня.",
+      "transliteration": "Ya tebya lyublyu, pobud' ryadom segodnya.",
+      "category": "Love",
+      "generated_at": "2026-12-05T18:38:37.902026"
+    },
+    {
+      "english": "Tell me you feel the same.",
+      "russian": "Скажи, что ты тоже так чувствуешь.",
+      "transliteration": "Skazhi, chto ty tozhe tak chuvstvuesh'.",
+      "category": "Love",
+      "generated_at": "2026-12-05T18:38:37.902038"
+    },
+    {
+      "english": "Come closer, I miss you so.",
+      "russian": "Подойди ближе, я так скучаю.",
+      "transliteration": "Podoydi blizhe, ya tak skuchayu.",
+      "category": "Love",
+      "generated_at": "2026-12-05T18:38:37.902040"
     }
   ],
-  "last_updated": "2026-12-05T11:33:19.437008"
+  "last_updated": "2026-12-05T18:38:37.902043"
 }
