@@ -30014,7 +30014,28 @@
       "transliteration": "Pomenyay odnu detal', i vsyo menyayetsya.",
       "category": "Creativity",
       "generated_at": "2026-12-06T11:28:11.966035"
+    },
+    {
+      "english": "I speak slower, so you understand me.",
+      "russian": "Я говорю медленнее, чтобы ты понял.",
+      "transliteration": "Ya govoryu medlennee, chtoby ty ponyal.",
+      "category": "Purpose",
+      "generated_at": "2026-12-06T18:32:09.705527"
+    },
+    {
+      "english": "I practice daily, even when I'm tired.",
+      "russian": "Я тренируюсь каждый день, даже когда устал.",
+      "transliteration": "Ya treniruyus kazhdy den, dazhe kogda ustal.",
+      "category": "Purpose",
+      "generated_at": "2026-12-06T18:32:09.705545"
+    },
+    {
+      "english": "I ask questions, then I listen well.",
+      "russian": "Я спрашиваю, потом внимательно слушаю.",
+      "transliteration": "Ya sprashivayu, potom vnimatelno slushayu.",
+      "category": "Purpose",
+      "generated_at": "2026-12-06T18:32:09.705546"
     }
   ],
-  "last_updated": "2026-12-06T11:28:11.966037"
+  "last_updated": "2026-12-06T18:32:09.705548"
 }
