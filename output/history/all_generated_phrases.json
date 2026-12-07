@@ -30077,7 +30077,28 @@
       "transliteration": "Vybiray spokoystviye, dazhe esli vsyo khaos.",
       "category": "Strength",
       "generated_at": "2026-12-07T12:46:52.758642"
+    },
+    {
+      "english": "Keep going, even when it’s boring.",
+      "russian": "Продолжай, даже когда скучно.",
+      "transliteration": "Prodolzhai, dazhe kogda skuchno",
+      "category": "Perseverance",
+      "generated_at": "2026-12-07T23:47:06.021948"
+    },
+    {
+      "english": "When it hurts, still take one step.",
+      "russian": "Когда больно, всё равно сделай шаг.",
+      "transliteration": "Kogda bol'no, vsyo ravno sdelay shag",
+      "category": "Perseverance",
+      "generated_at": "2026-12-07T23:47:06.021962"
+    },
+    {
+      "english": "I slip, then I restart calmly.",
+      "russian": "Я срываюсь, и потом спокойно начинаю снова.",
+      "transliteration": "Ya sryvaius', i potom spokojno nachinaiu snova",
+      "category": "Perseverance",
+      "generated_at": "2026-12-07T23:47:06.021963"
     }
   ],
-  "last_updated": "2026-12-07T12:46:52.758644"
+  "last_updated": "2026-12-07T23:47:06.021965"
 }
