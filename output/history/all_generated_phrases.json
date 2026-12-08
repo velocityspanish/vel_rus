@@ -30140,7 +30140,28 @@
       "transliteration": "Ya gotov(a) prostit', segodnya.",
       "category": "Forgiveness",
       "generated_at": "2026-12-08T13:59:35.593295"
+    },
+    {
+      "english": "Hope finds me, even when I doubt.",
+      "russian": "Надежда находит меня, даже когда я сомневаюсь.",
+      "transliteration": "Nadezhda nahodit menya, dazhe kogda ya somnevayus.",
+      "category": "Hope",
+      "generated_at": "2026-12-08T21:45:32.781597"
+    },
+    {
+      "english": "I calm down, and hope stays.",
+      "russian": "Я успокаиваюсь, и надежда остается.",
+      "transliteration": "Ya uspokaivayus, i nadezhda ostayetsya.",
+      "category": "Hope",
+      "generated_at": "2026-12-08T21:45:32.781616"
+    },
+    {
+      "english": "I’ll be brave, one day at a time.",
+      "russian": "Я буду смелым, по одному дню.",
+      "transliteration": "Ya budu smelym, po odnomu dnyu.",
+      "category": "Hope",
+      "generated_at": "2026-12-08T21:45:32.781641"
     }
   ],
-  "last_updated": "2026-12-08T13:59:35.593297"
+  "last_updated": "2026-12-08T21:45:32.781646"
 }
