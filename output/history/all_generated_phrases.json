@@ -30119,7 +30119,28 @@
       "transliteration": "Plechі opuskayutsya, mne spokoyneye.",
       "category": "Balance",
       "generated_at": "2026-12-08T07:27:26.760208"
+    },
+    {
+      "english": "I forgive you, and move on.",
+      "russian": "Я прощаю тебя, и иду дальше.",
+      "transliteration": "Ya proshchayu tebya, i idu dalshe.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-08T13:59:35.593277"
+    },
+    {
+      "english": "We can speak softly, and forgive.",
+      "russian": "Мы можем говорить мягко, и простить.",
+      "transliteration": "My mozhem govorit' myagko, i prostit'.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-08T13:59:35.593293"
+    },
+    {
+      "english": "I’m ready to forgive, today.",
+      "russian": "Я готов(а) простить, сегодня.",
+      "transliteration": "Ya gotov(a) prostit', segodnya.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-08T13:59:35.593295"
     }
   ],
-  "last_updated": "2026-12-08T07:27:26.760209"
+  "last_updated": "2026-12-08T13:59:35.593297"
 }
