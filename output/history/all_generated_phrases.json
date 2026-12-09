@@ -30161,7 +30161,28 @@
       "transliteration": "Ya budu smelym, po odnomu dnyu.",
       "category": "Hope",
       "generated_at": "2026-12-08T21:45:32.781641"
+    },
+    {
+      "english": "I see you, you matter to me.",
+      "russian": "Я тебя вижу, ты мне важен.",
+      "transliteration": "Ya tebya vizhu, ty mne vazhen.",
+      "category": "Kindness",
+      "generated_at": "2026-12-09T06:30:49.856945"
+    },
+    {
+      "english": "Breathe, and let it be easier.",
+      "russian": "Дыши, и станет легче.",
+      "transliteration": "Dishi, i stanet legche.",
+      "category": "Kindness",
+      "generated_at": "2026-12-09T06:30:49.856955"
+    },
+    {
+      "english": "It’s okay, I won’t judge you.",
+      "russian": "Ничего страшного, я не осуждаю.",
+      "transliteration": "Nichego strashnogo, ya ne osuzhdayu.",
+      "category": "Kindness",
+      "generated_at": "2026-12-09T06:30:49.856957"
     }
   ],
-  "last_updated": "2026-12-08T21:45:32.781646"
+  "last_updated": "2026-12-09T06:30:49.856959"
 }
