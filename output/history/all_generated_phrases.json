@@ -30329,7 +30329,28 @@
       "transliteration": "Segodnya mozhno nachat s malogo.",
       "category": "Wisdom",
       "generated_at": "2026-12-11T19:05:03.914138"
+    },
+    {
+      "english": "I stumble, and I keep talking.",
+      "russian": "Я спотыкаюсь, и продолжаю говорить.",
+      "transliteration": "Ya spotykaus', i prodolzhayu govorit'.",
+      "category": "Growth",
+      "generated_at": "2026-12-12T03:01:55.916141"
+    },
+    {
+      "english": "I speak first, think after.",
+      "russian": "Я говорю сначала, думаю потом.",
+      "transliteration": "Ya govoryu snachala, dumayu potom.",
+      "category": "Growth",
+      "generated_at": "2026-12-12T03:01:55.916156"
+    },
+    {
+      "english": "Today I try a new phrase.",
+      "russian": "Сегодня я пробую новую фразу.",
+      "transliteration": "Segodnya ya probuyu novuyu frazu.",
+      "category": "Growth",
+      "generated_at": "2026-12-12T03:01:55.916157"
     }
   ],
-  "last_updated": "2026-12-11T19:05:03.914140"
+  "last_updated": "2026-12-12T03:01:55.916159"
 }
