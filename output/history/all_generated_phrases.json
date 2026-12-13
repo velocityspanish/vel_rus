@@ -30434,7 +30434,28 @@
       "transliteration": "Nogi na polu, ya zdes'.",
       "category": "Balance",
       "generated_at": "2026-12-13T09:29:55.443096"
+    },
+    {
+      "english": "Breathe in, let the panic pass.",
+      "russian": "Вдохни, дай панике пройти.",
+      "transliteration": "Vdohni, day panike proyti.",
+      "category": "Strength",
+      "generated_at": "2026-12-13T17:05:48.871570"
+    },
+    {
+      "english": "Count to three, then respond.",
+      "russian": "Посчитай до трёх, потом отвечай.",
+      "transliteration": "Poschitay do tryoh, potom otvechay.",
+      "category": "Strength",
+      "generated_at": "2026-12-13T17:05:48.871585"
+    },
+    {
+      "english": "You can be tired and still try.",
+      "russian": "Можно быть уставшим, но всё равно.",
+      "transliteration": "Mozhno byt' ustavshim, no vsyo ravno.",
+      "category": "Strength",
+      "generated_at": "2026-12-13T17:05:48.871587"
     }
   ],
-  "last_updated": "2026-12-13T09:29:55.443098"
+  "last_updated": "2026-12-13T17:05:48.871589"
 }
