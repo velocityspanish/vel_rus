@@ -30476,7 +30476,28 @@
       "transliteration": "Если я замешкаюсь, я продолжаю.",
       "category": "Confidence",
       "generated_at": "2026-12-14T01:34:40.515648"
+    },
+    {
+      "english": "I breathe in, I loosen my mind.",
+      "russian": "Я дышу, я отпускаю мысли.",
+      "transliteration": "Ya dyshu, ya otpuskayu mysli.",
+      "category": "Purpose",
+      "generated_at": "2026-12-14T09:54:07.191441"
+    },
+    {
+      "english": "Slow down, speak with real care.",
+      "russian": "Спокойнее, говори бережно.",
+      "transliteration": "Spokoynee, govori berezhno.",
+      "category": "Purpose",
+      "generated_at": "2026-12-14T09:54:07.191458"
+    },
+    {
+      "english": "I speak clearly, no need to rush.",
+      "russian": "Говорю ясно, не надо спешить.",
+      "transliteration": "Govoryu yasno, ne nado speshit.",
+      "category": "Purpose",
+      "generated_at": "2026-12-14T09:54:07.191461"
     }
   ],
-  "last_updated": "2026-12-14T01:34:40.515649"
+  "last_updated": "2026-12-14T09:54:07.191463"
 }
