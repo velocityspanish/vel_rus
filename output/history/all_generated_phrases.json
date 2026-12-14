@@ -30455,7 +30455,28 @@
       "transliteration": "Mozhno byt' ustavshim, no vsyo ravno.",
       "category": "Strength",
       "generated_at": "2026-12-13T17:05:48.871587"
+    },
+    {
+      "english": "You’ve got this, start with one word.",
+      "russian": "У тебя получится, начни с одного слова.",
+      "transliteration": "У теба получится, начни с однoго слова.",
+      "category": "Confidence",
+      "generated_at": "2026-12-14T01:34:40.515633"
+    },
+    {
+      "english": "Breathe, relax your shoulders, speak.",
+      "russian": "Вдохни, расслабь плечи, говори.",
+      "transliteration": "Вдохни, рассла-бь плечи, говoри.",
+      "category": "Confidence",
+      "generated_at": "2026-12-14T01:34:40.515647"
+    },
+    {
+      "english": "Even if I hesitate, I keep going.",
+      "russian": "Если я замешкаюсь, я продолжаю.",
+      "transliteration": "Если я замешкаюсь, я продолжаю.",
+      "category": "Confidence",
+      "generated_at": "2026-12-14T01:34:40.515648"
     }
   ],
-  "last_updated": "2026-12-13T17:05:48.871589"
+  "last_updated": "2026-12-14T01:34:40.515649"
 }
