@@ -30560,7 +30560,28 @@
       "transliteration": "Spasibo, chto udelyili mne vremya.",
       "category": "Gratitude",
       "generated_at": "2026-12-15T15:57:33.219505"
+    },
+    {
+      "english": "When it’s tough, I keep going, quietly.",
+      "russian": "Когда трудно, я иду дальше, тихо.",
+      "transliteration": "Kogda trudno, ya idu dalshe, tikho.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-15T22:43:00.349230"
+    },
+    {
+      "english": "I miss a day, then I return.",
+      "russian": "Я пропущу день, и вернусь.",
+      "transliteration": "Ya propushchu den', i vernus'.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-15T22:43:00.349246"
+    },
+    {
+      "english": "I can’t right now, I’ll try later.",
+      "russian": "Сейчас не могу, попробую позже.",
+      "transliteration": "Seichas ne mogu, poprobuyu pozhe.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-15T22:43:00.349247"
     }
   ],
-  "last_updated": "2026-12-15T15:57:33.219507"
+  "last_updated": "2026-12-15T22:43:00.349248"
 }
