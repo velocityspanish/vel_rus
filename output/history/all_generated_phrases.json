@@ -30539,7 +30539,28 @@
       "transliteration": "Delay shagi, a ne idealnost po-russki.",
       "category": "Motivation",
       "generated_at": "2026-12-15T07:21:54.924590"
+    },
+    {
+      "english": "Thank you for your help today.",
+      "russian": "Спасибо за помощь сегодня.",
+      "transliteration": "Spasibo za pomoshch' segodnya.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-15T15:57:33.219489"
+    },
+    {
+      "english": "I appreciate your quick, clear explanations.",
+      "russian": "Спасибо за быстрые, понятные объяснения.",
+      "transliteration": "Spasibo za bystrye, ponyatnye ob'yasneniya.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-15T15:57:33.219503"
+    },
+    {
+      "english": "Thanks for taking time with me.",
+      "russian": "Спасибо, что уделили мне время.",
+      "transliteration": "Spasibo, chto udelyili mne vremya.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-15T15:57:33.219505"
     }
   ],
-  "last_updated": "2026-12-15T07:21:54.924591"
+  "last_updated": "2026-12-15T15:57:33.219507"
 }
