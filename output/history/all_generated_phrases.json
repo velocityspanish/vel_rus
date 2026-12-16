@@ -30581,7 +30581,28 @@
       "transliteration": "Seichas ne mogu, poprobuyu pozhe.",
       "category": "Perseverance",
       "generated_at": "2026-12-15T22:43:00.349247"
+    },
+    {
+      "english": "I’ll wait, and stay friendly.",
+      "russian": "Я подожду и останусь дружелюбным.",
+      "transliteration": "Ya podozhdui ostanus druzhelyubnym.",
+      "category": "Patience",
+      "generated_at": "2026-12-16T04:40:14.955038"
+    },
+    {
+      "english": "I can slow down, no problem.",
+      "russian": "Я могу замедлиться, всё нормально.",
+      "transliteration": "Ya mogu zamedlitsya, vsyo normal'no.",
+      "category": "Patience",
+      "generated_at": "2026-12-16T04:40:14.955053"
+    },
+    {
+      "english": "Hold steady, the answer comes.",
+      "russian": "Держись спокойно, ответ придёт.",
+      "transliteration": "Derzhis' spokoyno, otvet pridyot.",
+      "category": "Patience",
+      "generated_at": "2026-12-16T04:40:14.955055"
     }
   ],
-  "last_updated": "2026-12-15T22:43:00.349248"
+  "last_updated": "2026-12-16T04:40:14.955057"
 }
