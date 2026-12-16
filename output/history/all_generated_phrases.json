@@ -30602,7 +30602,28 @@
       "transliteration": "Derzhis' spokoyno, otvet pridyot.",
       "category": "Patience",
       "generated_at": "2026-12-16T04:40:14.955055"
+    },
+    {
+      "english": "Thanks for being there, it helps.",
+      "russian": "Спасибо, что ты рядом, это помогает.",
+      "transliteration": "Spasibo, chto ty ryadom, eto pomogает.",
+      "category": "Friendship",
+      "generated_at": "2026-12-16T09:44:08.829190"
+    },
+    {
+      "english": "Call me when you need quiet.",
+      "russian": "Позвони мне, если нужна тишина.",
+      "transliteration": "Pozvoni mne, yesli nuzhna tishina.",
+      "category": "Friendship",
+      "generated_at": "2026-12-16T09:44:08.829202"
+    },
+    {
+      "english": "I’m proud we keep choosing kindness.",
+      "russian": "Я горжусь тем, что мы выбираем доброту.",
+      "transliteration": "Ya gordyus' tem, chto my vybiraem dobrotu.",
+      "category": "Friendship",
+      "generated_at": "2026-12-16T09:44:08.829204"
     }
   ],
-  "last_updated": "2026-12-16T04:40:14.955057"
+  "last_updated": "2026-12-16T09:44:08.829206"
 }
