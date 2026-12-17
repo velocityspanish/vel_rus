@@ -30686,7 +30686,28 @@
       "transliteration": "Skazhi proshe, ya tebya ponimayu.",
       "category": "Purpose",
       "generated_at": "2026-12-17T02:06:02.463025"
+    },
+    {
+      "english": "Breathe out, loosen your jaw.",
+      "russian": "Выдохни, расслабь челюсть.",
+      "transliteration": "VydoKhni, rasslab' chelyust'.",
+      "category": "Strength",
+      "generated_at": "2026-12-17T09:20:47.236968"
+    },
+    {
+      "english": "One step at a time, you’ve got this.",
+      "russian": "Шаг за шагом, справишься.",
+      "transliteration": "Shag za shagom, spravish'sya.",
+      "category": "Strength",
+      "generated_at": "2026-12-17T09:20:47.236980"
+    },
+    {
+      "english": "Let it pass, don’t chase it.",
+      "russian": "Пусть проходит, не гони это.",
+      "transliteration": "Pust' prokhodit, ne goni eto.",
+      "category": "Strength",
+      "generated_at": "2026-12-17T09:20:47.236982"
     }
   ],
-  "last_updated": "2026-12-17T02:06:02.463028"
+  "last_updated": "2026-12-17T09:20:47.236984"
 }
