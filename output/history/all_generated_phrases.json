@@ -30770,7 +30770,28 @@
       "transliteration": "Segodnya derzhi rovnuyu temp.",
       "category": "Balance",
       "generated_at": "2026-12-18T09:13:58.990805"
+    },
+    {
+      "english": "A small kindness changes the whole day.",
+      "russian": "Маленькая доброта меняет весь день.",
+      "transliteration": "Malen'kaya dobrota menyayet ves' den'.",
+      "category": "Kindness",
+      "generated_at": "2026-12-18T16:04:31.541877"
+    },
+    {
+      "english": "Say thank you, and mean it.",
+      "russian": "Скажи спасибо, и говори от сердца.",
+      "transliteration": "Skazhi spasibo, i govori ot serdca.",
+      "category": "Kindness",
+      "generated_at": "2026-12-18T16:04:31.541890"
+    },
+    {
+      "english": "Be patient, even when you're busy.",
+      "russian": "Будь терпелив, даже когда спешишь.",
+      "transliteration": "Bud' terpeliv, dazhe kogda speshish'.",
+      "category": "Kindness",
+      "generated_at": "2026-12-18T16:04:31.541892"
     }
   ],
-  "last_updated": "2026-12-18T09:13:58.990806"
+  "last_updated": "2026-12-18T16:04:31.541894"
 }
