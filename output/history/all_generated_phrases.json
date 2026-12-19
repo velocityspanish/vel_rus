@@ -30791,7 +30791,28 @@
       "transliteration": "Bud' terpeliv, dazhe kogda speshish'.",
       "category": "Kindness",
       "generated_at": "2026-12-18T16:04:31.541892"
+    },
+    {
+      "english": "You can learn it, step by step.",
+      "russian": "Ты можешь учить это, шаг за шагом.",
+      "transliteration": "Ty mozhesh uchit' eto, shag za shagom.",
+      "category": "Motivation",
+      "generated_at": "2026-12-19T01:03:58.131468"
+    },
+    {
+      "english": "Read a little, then speak right away.",
+      "russian": "Почитай чуть-чуть, потом заговори сразу.",
+      "transliteration": "Pochitai chut'-chut', potom zagovori srazu.",
+      "category": "Motivation",
+      "generated_at": "2026-12-19T01:03:58.131483"
+    },
+    {
+      "english": "Slow down, your Russian will improve.",
+      "russian": "Не торопись, твой русский улучшится.",
+      "transliteration": "Ne toropis', tvoy russkiy uluchshitsya.",
+      "category": "Motivation",
+      "generated_at": "2026-12-19T01:03:58.131485"
     }
   ],
-  "last_updated": "2026-12-18T16:04:31.541894"
+  "last_updated": "2026-12-19T01:03:58.131487"
 }
