@@ -30812,7 +30812,28 @@
       "transliteration": "Ne toropis', tvoy russkiy uluchshitsya.",
       "category": "Motivation",
       "generated_at": "2026-12-19T01:03:58.131485"
+    },
+    {
+      "english": "I believe in myself, say it.",
+      "russian": "Я верю в себя, скажу.",
+      "transliteration": "Ya veryu v sebya, skazhu.",
+      "category": "Confidence",
+      "generated_at": "2026-12-19T08:56:22.893192"
+    },
+    {
+      "english": "Calm down, I can handle it.",
+      "russian": "Спокойно, я справлюсь.",
+      "transliteration": "Spokoyno, ya spravlyus.",
+      "category": "Confidence",
+      "generated_at": "2026-12-19T08:56:22.893204"
+    },
+    {
+      "english": "It’s okay if I stumble a bit.",
+      "russian": "Ничего страшного, если чуть споткнусь.",
+      "transliteration": "Nichego strashnogo, yesli chut spotknus.",
+      "category": "Confidence",
+      "generated_at": "2026-12-19T08:56:22.893206"
     }
   ],
-  "last_updated": "2026-12-19T01:03:58.131487"
+  "last_updated": "2026-12-19T08:56:22.893208"
 }
