@@ -1,6 +1,5 @@
 {
   "deck": [
-    "savanna",
     "desert",
     "lake",
     "snow",
@@ -21,7 +20,8 @@
   ],
   "recent": [
     "rainbow",
-    "nightglow"
+    "nightglow",
+    "savanna"
   ],
-  "updated": "2026-12-19T15:22:20.759129"
+  "updated": "2026-12-20T00:32:39.241705"
 }
