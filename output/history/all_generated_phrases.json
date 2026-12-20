@@ -30896,7 +30896,28 @@
       "transliteration": "Podnimi vzglyad, i stanet legche",
       "category": "Joy",
       "generated_at": "2026-12-20T09:02:54.944463"
+    },
+    {
+      "english": "I’m making progress, one bit at a time.",
+      "russian": "Я делаю прогресс, по чуть-чуть.",
+      "transliteration": "Ya delayu progress, po chut’-chut’.",
+      "category": "Success",
+      "generated_at": "2026-12-20T15:33:56.640705"
+    },
+    {
+      "english": "Keep your focus, don’t overthink it.",
+      "russian": "Держи фокус, не усложняй.",
+      "transliteration": "Derzhi fokus, ne uslozhnay.",
+      "category": "Success",
+      "generated_at": "2026-12-20T15:33:56.640723"
+    },
+    {
+      "english": "Mistakes happen, I’ll learn from them.",
+      "russian": "Ошибки бывают, я учусь на них.",
+      "transliteration": "Oshibki byvayut, ya uchus’ na nikh.",
+      "category": "Success",
+      "generated_at": "2026-12-20T15:33:56.640725"
     }
   ],
-  "last_updated": "2026-12-20T09:02:54.944465"
+  "last_updated": "2026-12-20T15:33:56.640728"
 }
