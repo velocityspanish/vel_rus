@@ -30917,7 +30917,28 @@
       "transliteration": "Oshibki byvayut, ya uchus’ na nikh.",
       "category": "Success",
       "generated_at": "2026-12-20T15:33:56.640725"
+    },
+    {
+      "english": "Take a slow breath, and reset.",
+      "russian": "Сделай медленный вдох, и перезагрузися.",
+      "transliteration": "Sdelay medlennyy vdokh, i perezagruzi-sya.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-21T00:58:03.018019"
+    },
+    {
+      "english": "Let your thoughts pass by, quietly.",
+      "russian": "Пусть мысли проходят, спокойно.",
+      "transliteration": "Pust’ mysli prokhodyat, spokoyno.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-21T00:58:03.018032"
+    },
+    {
+      "english": "Breathe out, unclench your worry.",
+      "russian": "Выдохни, отпусти тревогу.",
+      "transliteration": "Vydokhni, otpusti trevogu.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-21T00:58:03.018034"
     }
   ],
-  "last_updated": "2026-12-20T15:33:56.640728"
+  "last_updated": "2026-12-21T00:58:03.018036"
 }
