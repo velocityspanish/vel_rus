@@ -31022,7 +31022,28 @@
       "transliteration": "Tsení usiliya, a ne ideal'nyy rezul'tat.",
       "category": "Wisdom",
       "generated_at": "2026-12-22T09:53:40.842078"
+    },
+    {
+      "english": "Breathe in, and keep walking forward.",
+      "russian": "Вдохни, и иди дальше.",
+      "transliteration": "Vdohni, i idi dalshe",
+      "category": "Courage",
+      "generated_at": "2026-12-22T17:24:03.626994"
+    },
+    {
+      "english": "I’m scared, but I’ll do it.",
+      "russian": "Мне страшно, но я сделаю.",
+      "transliteration": "Mne strashno, no ya sdelaû",
+      "category": "Courage",
+      "generated_at": "2026-12-22T17:24:03.627008"
+    },
+    {
+      "english": "Say hello first, even unsure.",
+      "russian": "Скажи «привет» первым, даже если сомневаешься.",
+      "transliteration": "Skazhi «privet» pervym, dazhe esli somnevayeshsya",
+      "category": "Courage",
+      "generated_at": "2026-12-22T17:24:03.627009"
     }
   ],
-  "last_updated": "2026-12-22T09:53:40.842080"
+  "last_updated": "2026-12-22T17:24:03.627011"
 }
