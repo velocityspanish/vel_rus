@@ -31106,7 +31106,28 @@
       "transliteration": "Ya otpuskayu, i mne legche,",
       "category": "Joy",
       "generated_at": "2026-12-23T17:02:09.395463"
+    },
+    {
+      "english": "Thank you for your encouragement, seriously.",
+      "russian": "Спасибо за твое ободрение, правда.",
+      "transliteration": "Spasibo za tvoe obodreniye, pravda.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-24T02:18:35.358671"
+    },
+    {
+      "english": "I’m thankful, you always answer me.",
+      "russian": "Я благодарен, ты всегда отвечаешь.",
+      "transliteration": "Ya blagodaren, ty vsegda otvechayes h'.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-24T02:18:35.358686"
+    },
+    {
+      "english": "Thanks for making this lesson easy.",
+      "russian": "Спасибо, ты сделал(а) урок проще.",
+      "transliteration": "Spasibo, ty sdelal(a) urok proshche.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-24T02:18:35.358688"
     }
   ],
-  "last_updated": "2026-12-23T17:02:09.395466"
+  "last_updated": "2026-12-24T02:18:35.358690"
 }
