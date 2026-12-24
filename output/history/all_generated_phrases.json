@@ -31148,7 +31148,28 @@
       "transliteration": "Ya sam spravlyus', ne volnuytes'.",
       "category": "Kindness",
       "generated_at": "2026-12-24T09:54:26.222057"
+    },
+    {
+      "english": "Inhale slowly, let your mind settle.",
+      "russian": "Вдохни медленно, и мысли утихнут.",
+      "transliteration": "Vdohni medlenno, i mysli utihnut.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-24T17:01:29.415450"
+    },
+    {
+      "english": "Exhale fully, unclench your hands.",
+      "russian": "Выдохни до конца, расслабь ладони.",
+      "transliteration": "Vydohni do kontsa, rasslablai ladoni.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-24T17:01:29.415461"
+    },
+    {
+      "english": "Feel your chest rise, soften inside.",
+      "russian": "Почувствуй, как поднимается грудь, смягчись.",
+      "transliteration": "Pochuvstvuy, kak podnimaetsya grud', smyagch'sya.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-24T17:01:29.415463"
     }
   ],
-  "last_updated": "2026-12-24T09:54:26.222059"
+  "last_updated": "2026-12-24T17:01:29.415465"
 }
