@@ -31127,7 +31127,28 @@
       "transliteration": "Spasibo, ty sdelal(a) urok proshche.",
       "category": "Gratitude",
       "generated_at": "2026-12-24T02:18:35.358688"
+    },
+    {
+      "english": "Please go ahead, I’ll wait.",
+      "russian": "Пожалуйста, проходите, я подожду.",
+      "transliteration": "Pozhaluysta, prokhodite, ya podozhdu.",
+      "category": "Kindness",
+      "generated_at": "2026-12-24T09:54:26.222042"
+    },
+    {
+      "english": "Take your time, I’m not in a rush.",
+      "russian": "Успокойтесь, я никуда не спешу.",
+      "transliteration": "Uspokaytes', ya nikuda ne speshu.",
+      "category": "Kindness",
+      "generated_at": "2026-12-24T09:54:26.222055"
+    },
+    {
+      "english": "I’ve got it, don’t worry.",
+      "russian": "Я сам справлюсь, не волнуйтесь.",
+      "transliteration": "Ya sam spravlyus', ne volnuytes'.",
+      "category": "Kindness",
+      "generated_at": "2026-12-24T09:54:26.222057"
     }
   ],
-  "last_updated": "2026-12-24T02:18:35.358690"
+  "last_updated": "2026-12-24T09:54:26.222059"
 }
