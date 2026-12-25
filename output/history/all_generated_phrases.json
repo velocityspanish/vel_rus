@@ -31211,7 +31211,28 @@
       "transliteration": "Sdelai segodnya nemnogo smel’eye.",
       "category": "Motivation",
       "generated_at": "2026-12-25T10:23:43.841971"
+    },
+    {
+      "english": "I stay patient, even when it's hard.",
+      "russian": "Я сохраняю терпение, даже когда трудно.",
+      "transliteration": "Ya sohranyayu terpenie, dazhe kogda trudno.",
+      "category": "Patience",
+      "generated_at": "2026-12-25T17:04:04.140799"
+    },
+    {
+      "english": "Take a breath, then slow down.",
+      "russian": "Вдохни, потом немного сбавь темп.",
+      "transliteration": "Vdohni, potom nemnogo sbav temp.",
+      "category": "Patience",
+      "generated_at": "2026-12-25T17:04:04.140811"
+    },
+    {
+      "english": "I can wait, my pace is mine.",
+      "russian": "Я могу подождать, мой темп мой.",
+      "transliteration": "Ya mogu podozhdat', moy temp moy.",
+      "category": "Patience",
+      "generated_at": "2026-12-25T17:04:04.140812"
     }
   ],
-  "last_updated": "2026-12-25T10:23:43.841972"
+  "last_updated": "2026-12-25T17:04:04.140814"
 }
