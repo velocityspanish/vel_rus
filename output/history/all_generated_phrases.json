@@ -31169,7 +31169,28 @@
       "transliteration": "Pochuvstvuy, kak podnimaetsya grud', smyagch'sya.",
       "category": "Mindfulness",
       "generated_at": "2026-12-24T17:01:29.415463"
+    },
+    {
+      "english": "Take a breath, you’re safe right now.",
+      "russian": "Вдохни, сейчас ты в безопасности.",
+      "transliteration": "Vdohni, сейchas ty v bezopasnosti.",
+      "category": "Strength",
+      "generated_at": "2026-12-25T02:13:50.835201"
+    },
+    {
+      "english": "Relax your shoulders, keep going anyway.",
+      "russian": "Расслабь плечи, все равно продолжай.",
+      "transliteration": "Rasslab' plechi, vse ravno prodolzhay.",
+      "category": "Strength",
+      "generated_at": "2026-12-25T02:13:50.835213"
+    },
+    {
+      "english": "Let your jaw loosen, don’t fight it.",
+      "russian": "Пусти челюсть, не сражайся с этим.",
+      "transliteration": "Pusti chelyust', ne srazhay'sya s etim.",
+      "category": "Strength",
+      "generated_at": "2026-12-25T02:13:50.835215"
     }
   ],
-  "last_updated": "2026-12-24T17:01:29.415465"
+  "last_updated": "2026-12-25T02:13:50.835217"
 }
