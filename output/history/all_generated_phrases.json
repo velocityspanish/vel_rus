@@ -31274,7 +31274,28 @@
       "transliteration": "Ni slova lishnego, prosto dyshi medlenno",
       "category": "Inner Peace",
       "generated_at": "2026-12-26T09:29:15.910246"
+    },
+    {
+      "english": "You’re getting closer, one try at once.",
+      "russian": "Ты становишься ближе, за одну попытку.",
+      "transliteration": "Ty stanovish'sya blizhe, za odnu popytku.",
+      "category": "Success",
+      "generated_at": "2026-12-26T16:01:34.825527"
+    },
+    {
+      "english": "Keep going, you’re building real confidence.",
+      "russian": "Продолжай, ты нарабатываешь уверенность.",
+      "transliteration": "Prodolzhay, ty narabatyvayesh' uverennost'.",
+      "category": "Success",
+      "generated_at": "2026-12-26T16:01:34.825542"
+    },
+    {
+      "english": "Focus on meaning, not perfect grammar.",
+      "russian": "Думай о смысле, а не о грамматике.",
+      "transliteration": "Dumay o smysle, a ne o grammatike.",
+      "category": "Success",
+      "generated_at": "2026-12-26T16:01:34.825544"
     }
   ],
-  "last_updated": "2026-12-26T09:29:15.910249"
+  "last_updated": "2026-12-26T16:01:34.825545"
 }
