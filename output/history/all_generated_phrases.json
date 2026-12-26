@@ -31232,7 +31232,28 @@
       "transliteration": "Ya mogu podozhdat', moy temp moy.",
       "category": "Patience",
       "generated_at": "2026-12-25T17:04:04.140812"
+    },
+    {
+      "english": "I can forgive, and keep going.",
+      "russian": "Я могу простить, и идти дальше.",
+      "transliteration": "Ya mogu prostit', i idti dalshe.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-26T02:04:54.087179"
+    },
+    {
+      "english": "I forgive, even if it’s hard.",
+      "russian": "Я прощаю, даже если трудно.",
+      "transliteration": "Ya proshchayu, даzhe yesli trudno.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-26T02:04:54.087195"
+    },
+    {
+      "english": "I choose mercy, not revenge.",
+      "russian": "Я выбираю милосердие, а не месть.",
+      "transliteration": "Ya vybiraю miloserdiye, a ne mest'.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-26T02:04:54.087197"
     }
   ],
-  "last_updated": "2026-12-25T17:04:04.140814"
+  "last_updated": "2026-12-26T02:04:54.087200"
 }
