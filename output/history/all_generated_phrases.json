@@ -31337,7 +31337,28 @@
       "transliteration": "Govori sebe dobrye slova, dazhe tikho.",
       "category": "Positive Life",
       "generated_at": "2026-12-27T09:52:50.820572"
+    },
+    {
+      "english": "I can do this, one breath.",
+      "russian": "Я могу это, один вдох.",
+      "transliteration": "Ya mogu eto, odin vdok.",
+      "category": "Confidence",
+      "generated_at": "2026-12-27T16:47:58.751891"
+    },
+    {
+      "english": "Slow down, and I’ll sound natural.",
+      "russian": "Медленнее, и я буду звучать естественно.",
+      "transliteration": "Medlennee, i ya budu zvuchat estestvenno.",
+      "category": "Confidence",
+      "generated_at": "2026-12-27T16:47:58.751905"
+    },
+    {
+      "english": "If I miss a word, it's fine.",
+      "russian": "Если я потеряю слово, это нормально.",
+      "transliteration": "Esli ya poteryayu slovo, eto normal'no.",
+      "category": "Confidence",
+      "generated_at": "2026-12-27T16:47:58.751907"
     }
   ],
-  "last_updated": "2026-12-27T09:52:50.820574"
+  "last_updated": "2026-12-27T16:47:58.751910"
 }
