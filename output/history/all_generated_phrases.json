@@ -31379,7 +31379,28 @@
       "transliteration": "Dayav sdelayem segodnya luchshe vmeste.",
       "category": "Love",
       "generated_at": "2026-12-28T01:58:19.596313"
+    },
+    {
+      "english": "Thanks for checking on me, really.",
+      "russian": "Спасибо, что ты проверяешь меня.",
+      "transliteration": "Spasibo, chto ty proverяyesh menya.",
+      "category": "Friendship",
+      "generated_at": "2026-12-28T10:55:35.571557"
+    },
+    {
+      "english": "Let’s talk, even if it’s messy.",
+      "russian": "Давай поговорим, даже если сложно.",
+      "transliteration": "Davay pogovorim, dazhe esli slozhno.",
+      "category": "Friendship",
+      "generated_at": "2026-12-28T10:55:35.571572"
+    },
+    {
+      "english": "Your support steadies me, today.",
+      "russian": "Твоя поддержка меня успокаивает, сегодня.",
+      "transliteration": "Tvoya podderzhka menya uspokaivayet, segodnya.",
+      "category": "Friendship",
+      "generated_at": "2026-12-28T10:55:35.571574"
     }
   ],
-  "last_updated": "2026-12-28T01:58:19.596314"
+  "last_updated": "2026-12-28T10:55:35.571577"
 }
