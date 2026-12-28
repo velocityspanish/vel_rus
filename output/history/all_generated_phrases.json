@@ -31358,7 +31358,28 @@
       "transliteration": "Esli ya poteryayu slovo, eto normal'no.",
       "category": "Confidence",
       "generated_at": "2026-12-27T16:47:58.751907"
+    },
+    {
+      "english": "I’m here for you, always,",
+      "russian": "Я рядом с тобой, всегда.",
+      "transliteration": "Ya ryadom s toboy, vsegda.",
+      "category": "Love",
+      "generated_at": "2026-12-28T01:58:19.596298"
+    },
+    {
+      "english": "My heart warms when you come.",
+      "russian": "Твоё присутствие согревает моё сердце.",
+      "transliteration": "Tvoye prisutstviye sogrevaet moye serdtse.",
+      "category": "Love",
+      "generated_at": "2026-12-28T01:58:19.596312"
+    },
+    {
+      "english": "Let’s make today better, together.",
+      "russian": "Давай сделаем сегодня лучше вместе.",
+      "transliteration": "Dayav sdelayem segodnya luchshe vmeste.",
+      "category": "Love",
+      "generated_at": "2026-12-28T01:58:19.596313"
     }
   ],
-  "last_updated": "2026-12-27T16:47:58.751910"
+  "last_updated": "2026-12-28T01:58:19.596314"
 }
