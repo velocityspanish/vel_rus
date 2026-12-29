@@ -31421,7 +31421,28 @@
       "transliteration": "Seichas ya govoryu sebe myagko",
       "category": "Happiness",
       "generated_at": "2026-12-28T20:38:42.519435"
+    },
+    {
+      "english": "I make time for Russian every day.",
+      "russian": "Я нахожу время для русского каждый день.",
+      "transliteration": "Ya nahozhu vremya dlya russkogo kazhdyi den'.",
+      "category": "Purpose",
+      "generated_at": "2026-12-29T04:09:49.530523"
+    },
+    {
+      "english": "Today, I speak Russian, even imperfectly.",
+      "russian": "Сегодня я говорю по-русски, пусть и с ошибками.",
+      "transliteration": "Segodnya ya govoryu po-russki, pust' i s oshibkami.",
+      "category": "Purpose",
+      "generated_at": "2026-12-29T04:09:49.530539"
+    },
+    {
+      "english": "I learn by listening, then trying.",
+      "russian": "Я учусь, слушая, и потом пробую.",
+      "transliteration": "Ya uchus', slushaya, i potom probuyu.",
+      "category": "Purpose",
+      "generated_at": "2026-12-29T04:09:49.530541"
     }
   ],
-  "last_updated": "2026-12-28T20:38:42.519438"
+  "last_updated": "2026-12-29T04:09:49.530543"
 }
