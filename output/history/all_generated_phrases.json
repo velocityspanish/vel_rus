@@ -31442,7 +31442,28 @@
       "transliteration": "Ya uchus', slushaya, i potom probuyu.",
       "category": "Purpose",
       "generated_at": "2026-12-29T04:09:49.530541"
+    },
+    {
+      "english": "I keep going, one more try.",
+      "russian": "Я продолжаю, ещё одна попытка.",
+      "transliteration": "Ya prodolzhayu, eshchyo odna popytka.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-29T10:30:07.666153"
+    },
+    {
+      "english": "Even tired, I do it anyway.",
+      "russian": "Даже устав, я всё равно делаю.",
+      "transliteration": "Dazhe ustav, ya vsyo ravno delayu.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-29T10:30:07.666164"
+    },
+    {
+      "english": "Slow is fine, I keep practicing.",
+      "russian": "Медленно, но я продолжаю практиковаться.",
+      "transliteration": "Medlenno, no ya prodolzhayu praktikovatsya.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-29T10:30:07.666169"
     }
   ],
-  "last_updated": "2026-12-29T04:09:49.530543"
+  "last_updated": "2026-12-29T10:30:07.666171"
 }
