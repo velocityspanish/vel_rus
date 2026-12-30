@@ -31526,7 +31526,28 @@
       "transliteration": "Pomenyay final, prosto radi igry.",
       "category": "Creativity",
       "generated_at": "2026-12-30T10:23:09.441232"
+    },
+    {
+      "english": "You’ve got time, keep going.",
+      "russian": "У тебя есть время, продолжай.",
+      "transliteration": "U tebya yest' vremya, prodolzhay.",
+      "category": "Success",
+      "generated_at": "2026-12-30T17:28:24.613891"
+    },
+    {
+      "english": "Take a breath, then answer.",
+      "russian": "Сделай вдох, затем ответь.",
+      "transliteration": "Sdelay vdokh, zatem otvet'.",
+      "category": "Success",
+      "generated_at": "2026-12-30T17:28:24.613904"
+    },
+    {
+      "english": "Start gently, you can adjust later.",
+      "russian": "Начни мягко, потом подстроишься.",
+      "transliteration": "Nachni myagko, potom podstroysh'sya.",
+      "category": "Success",
+      "generated_at": "2026-12-30T17:28:24.613905"
     }
   ],
-  "last_updated": "2026-12-30T10:23:09.441234"
+  "last_updated": "2026-12-30T17:28:24.613907"
 }
