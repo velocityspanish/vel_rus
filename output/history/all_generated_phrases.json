@@ -31568,7 +31568,28 @@
       "transliteration": "Pust' plechi opustyatsya, legko",
       "category": "Mindfulness",
       "generated_at": "2026-12-31T02:14:13.600836"
+    },
+    {
+      "english": "I’ll slow down, and I’ll listen.",
+      "russian": "Я замедлюсь, и я послушаю.",
+      "transliteration": "Ya zamedlyus', i ya poslushayu.",
+      "category": "Patience",
+      "generated_at": "2026-12-31T10:16:43.889697"
+    },
+    {
+      "english": "Hold on, it will work out.",
+      "russian": "Подожди, всё получится.",
+      "transliteration": "Podozhdi, vsyo poluchitsya.",
+      "category": "Patience",
+      "generated_at": "2026-12-31T10:16:43.889717"
+    },
+    {
+      "english": "Let it breathe, don’t force it.",
+      "russian": "Пусть немного подышит, не дави.",
+      "transliteration": "Pust' nemnogo podyshet, ne davi.",
+      "category": "Patience",
+      "generated_at": "2026-12-31T10:16:43.889720"
     }
   ],
-  "last_updated": "2026-12-31T02:14:13.600838"
+  "last_updated": "2026-12-31T10:16:43.889722"
 }
