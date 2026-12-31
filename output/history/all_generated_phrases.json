@@ -31547,7 +31547,28 @@
       "transliteration": "Nachni myagko, potom podstroysh'sya.",
       "category": "Success",
       "generated_at": "2026-12-30T17:28:24.613905"
+    },
+    {
+      "english": "Unclench your jaw, let it rest,",
+      "russian": "Разожми челюсть, пусть отдохнёт,",
+      "transliteration": "Razozhmi chelyust', pust' otdokhnët,",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-31T02:14:13.600821"
+    },
+    {
+      "english": "Relax your tongue, breathe a bit.",
+      "russian": "Расслабь язык, подыши чуть-чуть.",
+      "transliteration": "Rasslab' yazyk, podyshi chut'-chut'",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-31T02:14:13.600835"
+    },
+    {
+      "english": "Let your shoulders fall, comfortably.",
+      "russian": "Пусть плечи опустятся, легко.",
+      "transliteration": "Pust' plechi opustyatsya, legko",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-31T02:14:13.600836"
     }
   ],
-  "last_updated": "2026-12-30T17:28:24.613907"
+  "last_updated": "2026-12-31T02:14:13.600838"
 }
