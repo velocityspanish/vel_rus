@@ -31715,7 +31715,28 @@
       "transliteration": "Nogi na zemle, i mysli vozvrashchayutsya spokoyno.",
       "category": "Balance",
       "generated_at": "2027-01-02T09:57:22.963608"
+    },
+    {
+      "english": "Hope, I’m here, still going.",
+      "russian": "Надежда, я здесь, иду дальше.",
+      "transliteration": "Nadezhda, ya zdes, idu dalshe.",
+      "category": "Hope",
+      "generated_at": "2027-01-02T16:45:55.934081"
+    },
+    {
+      "english": "I keep hope close, despite everything.",
+      "russian": "Я держу надежду рядом, несмотря ни на что.",
+      "transliteration": "Ya derzhu nadezhdu ryadom, nesmotrya ni na chto.",
+      "category": "Hope",
+      "generated_at": "2027-01-02T16:45:55.934097"
+    },
+    {
+      "english": "Hope says, it will work out.",
+      "russian": "Надежда говорит: всё наладится.",
+      "transliteration": "Nadezhda govorit: vsyo naladitsya.",
+      "category": "Hope",
+      "generated_at": "2027-01-02T16:45:55.934098"
     }
   ],
-  "last_updated": "2027-01-02T09:57:22.963610"
+  "last_updated": "2027-01-02T16:45:55.934100"
 }
