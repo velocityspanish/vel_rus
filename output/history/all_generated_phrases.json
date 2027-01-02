@@ -31694,7 +31694,28 @@
       "transliteration": "Mozhno sdelat' pauzu, potom nachni snova.",
       "category": "Strength",
       "generated_at": "2027-01-02T02:28:36.462725"
+    },
+    {
+      "english": "Breathe, and let your body settle.",
+      "russian": "Дыши, и дай телу успокоиться.",
+      "transliteration": "Dyshi, i day tebyo uspokoyitsya.",
+      "category": "Balance",
+      "generated_at": "2027-01-02T09:57:22.963594"
+    },
+    {
+      "english": "Unclench your jaw, soften your face.",
+      "russian": "Расслабь челюсть, смягчи выражение лица.",
+      "transliteration": "Rasslab chyelyust, smyagchi vyrazheniye litsa.",
+      "category": "Balance",
+      "generated_at": "2027-01-02T09:57:22.963606"
+    },
+    {
+      "english": "Feet grounded, mind comes back gently.",
+      "russian": "Ноги на земле, и мысли возвращаются спокойно.",
+      "transliteration": "Nogi na zemle, i mysli vozvrashchayutsya spokoyno.",
+      "category": "Balance",
+      "generated_at": "2027-01-02T09:57:22.963608"
     }
   ],
-  "last_updated": "2027-01-02T02:28:36.462727"
+  "last_updated": "2027-01-02T09:57:22.963610"
 }
