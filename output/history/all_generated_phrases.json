@@ -31673,7 +31673,28 @@
       "transliteration": "Dazhe malen'kiy progress chuvstvuetsya segodnya.",
       "category": "Growth",
       "generated_at": "2027-01-01T17:57:01.156246"
+    },
+    {
+      "english": "Breathe in, and keep going anyway.",
+      "russian": "Вдохни, и продолжай, несмотря ни на что.",
+      "transliteration": "Vdohní, i prodolzhay, nesmotrya ni na chto.",
+      "category": "Strength",
+      "generated_at": "2027-01-02T02:28:36.462712"
+    },
+    {
+      "english": "Relax your face, you’re still okay.",
+      "russian": "Расслабь лицо, с тобой всё нормально.",
+      "transliteration": "Rasslab' lico, s toboy vsyo normal'no.",
+      "category": "Strength",
+      "generated_at": "2027-01-02T02:28:36.462723"
+    },
+    {
+      "english": "You can pause, then start again.",
+      "russian": "Можно сделать паузу, потом начни снова.",
+      "transliteration": "Mozhno sdelat' pauzu, potom nachni snova.",
+      "category": "Strength",
+      "generated_at": "2027-01-02T02:28:36.462725"
     }
   ],
-  "last_updated": "2027-01-01T17:57:01.156248"
+  "last_updated": "2027-01-02T02:28:36.462727"
 }
